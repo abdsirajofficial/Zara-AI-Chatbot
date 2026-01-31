@@ -1,0 +1,19 @@
+{
+  "name": "zaras-ai-chatbot",
+  "version": "1.0.0",
+  "description": "A draggable, always-on-top AI chatbot desktop application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --inspect"
+  },
+  "keywords": ["electron", "chatbot", "openai", "ai"],
+  "author": "Zara",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.2.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.7"
+  }
+}

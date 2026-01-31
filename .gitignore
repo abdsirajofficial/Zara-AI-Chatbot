@@ -1,0 +1,159 @@
+# ===================================
+# COMMON
+# ===================================
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ===================================
+# FRONTEND (Electron/Node.js)
+# ===================================
+
+# Dependencies
+application/node_modules/
+application/package-lock.json
+application/yarn.lock
+application/pnpm-lock.yaml
+
+# Build Output
+application/dist/
+application/out/
+application/build/
+application/.webpack/
+
+# Electron Build
+application/release/
+application/app-builds/
+application/*.tgz
+
+# ===================================
+# BACKEND (Python/FastAPI)
+# ===================================
+
+# Virtual Environment
+server/venv/
+server/env/
+server/.venv/
+server/ENV/
+server/virtualenv/
+
+# Python Cache
+server/__pycache__/
+server/**/__pycache__/
+server/*.py[cod]
+server/**/*.py[cod]
+server/*$py.class
+server/**/*$py.class
+
+# Distribution / Packaging
+server/.Python
+server/build/
+server/develop-eggs/
+server/dist/
+server/downloads/
+server/eggs/
+server/.eggs/
+server/lib/
+server/lib64/
+server/parts/
+server/sdist/
+server/var/
+server/wheels/
+server/*.egg-info/
+server/.installed.cfg
+server/*.egg
+server/MANIFEST
+
+# PyInstaller
+server/*.manifest
+server/*.spec
+
+# Unit test / coverage
+server/.pytest_cache/
+server/.coverage
+server/.coverage.*
+server/htmlcov/
+server/.tox/
+server/.nox/
+server/coverage.xml
+server/*.cover
+
+# Jupyter Notebook
+server/.ipynb_checkpoints
+
+# pyenv
+server/.python-version
+
+# celery
+server/celerybeat-schedule
+server/celerybeat.pid
+
+# mypy
+server/.mypy_cache/
+server/.dmypy.json
+server/dmypy.json
+
+# Pyre type checker
+server/.pyre/
+
+# Batch/Script files (optional - uncomment if you don't want to track them)
+# server/*.bat
+# server/*.ps1
+
+# ===================================
+# DATABASE (if added in future)
+# ===================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===================================
+# SECRETS & KEYS
+# ===================================
+*.pem
+*.key
+*.cert
+credentials.json
+secrets.json
+
+# ===================================
+# MISC
+# ===================================
+.sass-cache/
+*.pid
+*.seed
+*.pid.lock
+.env.test
